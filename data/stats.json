@@ -10,12 +10,12 @@
     "summary": "An unofficial Google Translate API for Python",
     "author": null,
     "downloads_lifetime": 101000000,
-    "downloads_2026": 15508489,
-    "downloads_2026_with_mirrors": 15520313,
-    "downloads_last_month": 672376,
-    "downloads_last_week": 99881,
-    "downloads_last_day": 14908,
-    "fetched_at": "2026-12-10T20:36:56.033874+00:00"
+    "downloads_2026": 15475907,
+    "downloads_2026_with_mirrors": 15487949,
+    "downloads_last_month": 623644,
+    "downloads_last_week": 98527,
+    "downloads_last_day": 16348,
+    "fetched_at": "2026-12-11T21:43:31.686383+00:00"
   },
   "googletrans-curl": {
     "package_id": "googletrans-curl",
@@ -28,12 +28,12 @@
     "summary": "A drop-in replacement for googletrans using curl-cffi to prevent HTTP 429 rate limits",
     "author": null,
     "downloads_lifetime": 4000,
-    "downloads_2026": 2040,
-    "downloads_2026_with_mirrors": 3599,
-    "downloads_last_month": 998,
-    "downloads_last_week": 313,
-    "downloads_last_day": 54,
-    "fetched_at": "2026-12-10T20:36:56.033874+00:00"
+    "downloads_2026": 2061,
+    "downloads_2026_with_mirrors": 3646,
+    "downloads_last_month": 967,
+    "downloads_last_week": 301,
+    "downloads_last_day": 21,
+    "fetched_at": "2026-12-11T21:43:31.686383+00:00"
   },
   "googletrans-py": {
     "package_id": "googletrans-py",
@@ -46,12 +46,12 @@
     "summary": "Free Google Translate API for Python. Translates totally free of charge.",
     "author": "StarkProgrammer",
     "downloads_lifetime": 2000000,
-    "downloads_2026": 484813,
-    "downloads_2026_with_mirrors": 485907,
-    "downloads_last_month": 67412,
-    "downloads_last_week": 10994,
-    "downloads_last_day": 1523,
-    "fetched_at": "2026-12-10T20:36:56.033874+00:00"
+    "downloads_2026": 484229,
+    "downloads_2026_with_mirrors": 485332,
+    "downloads_last_month": 66400,
+    "downloads_last_week": 10989,
+    "downloads_last_day": 1421,
+    "fetched_at": "2026-12-11T21:43:31.686383+00:00"
   },
   "googletrans-py39": {
     "package_id": "googletrans-py39",
@@ -64,12 +64,12 @@
     "summary": "Free Google Translate API for Python. Translates totally free of charge.",
     "author": "Coykto",
     "downloads_lifetime": 24000,
-    "downloads_2026": 3945,
-    "downloads_2026_with_mirrors": 4302,
-    "downloads_last_month": 291,
-    "downloads_last_week": 80,
-    "downloads_last_day": 7,
-    "fetched_at": "2026-12-10T20:36:56.033874+00:00"
+    "downloads_2026": 3941,
+    "downloads_2026_with_mirrors": 4298,
+    "downloads_last_month": 298,
+    "downloads_last_week": 52,
+    "downloads_last_day": 10,
+    "fetched_at": "2026-12-11T21:43:31.686383+00:00"
   },
   "googletrans-python": {
     "package_id": "googletrans-python",
@@ -82,12 +82,12 @@
     "summary": "googletrans-python package.",
     "author": "leeyunjai",
     "downloads_lifetime": 11000,
-    "downloads_2026": 825,
-    "downloads_2026_with_mirrors": 1165,
-    "downloads_last_month": 159,
-    "downloads_last_week": 25,
-    "downloads_last_day": 11,
-    "fetched_at": "2026-12-10T20:36:56.033874+00:00"
+    "downloads_2026": 828,
+    "downloads_2026_with_mirrors": 1169,
+    "downloads_last_month": 160,
+    "downloads_last_week": 22,
+    "downloads_last_day": 5,
+    "fetched_at": "2026-12-11T21:43:31.686383+00:00"
   },
   "googletrans-sw": {
     "package_id": "googletrans-sw",
@@ -101,11 +101,11 @@
     "author": "Skywind5487",
     "downloads_lifetime": 4000,
     "downloads_2026": 120,
-    "downloads_2026_with_mirrors": 547,
-    "downloads_last_month": 24,
-    "downloads_last_week": 6,
+    "downloads_2026_with_mirrors": 546,
+    "downloads_last_month": 23,
+    "downloads_last_week": 5,
     "downloads_last_day": 0,
-    "fetched_at": "2026-12-10T20:36:56.033874+00:00"
+    "fetched_at": "2026-12-11T21:43:31.686383+00:00"
   },
   "googletrans-wheel": {
     "package_id": "googletrans-wheel",
@@ -120,10 +120,10 @@
     "downloads_lifetime": 2000,
     "downloads_2026": 119,
     "downloads_2026_with_mirrors": 349,
-    "downloads_last_month": 22,
+    "downloads_last_month": 21,
     "downloads_last_week": 3,
     "downloads_last_day": 0,
-    "fetched_at": "2026-12-10T20:36:56.033874+00:00"
+    "fetched_at": "2026-12-11T21:43:31.686383+00:00"
   },
   "googletrans-di": {
     "package_id": "googletrans-di",
@@ -136,12 +136,12 @@
     "summary": "Free Google Translate API for Python. Translates totally free of charge.",
     "author": null,
     "downloads_lifetime": 12000,
-    "downloads_2026": 3305,
-    "downloads_2026_with_mirrors": 4239,
-    "downloads_last_month": 227,
-    "downloads_last_week": 4,
+    "downloads_2026": 3297,
+    "downloads_2026_with_mirrors": 4225,
+    "downloads_last_month": 225,
+    "downloads_last_week": 2,
     "downloads_last_day": 0,
-    "fetched_at": "2026-12-10T20:36:56.033874+00:00"
+    "fetched_at": "2026-12-11T21:43:31.686383+00:00"
   },
   "googletrans-modified": {
     "package_id": "googletrans-modified",
@@ -154,12 +154,12 @@
     "summary": "Free Google Translate API for Python. Translates totally free of charge.",
     "author": "Hayk Serobyan",
     "downloads_lifetime": 15000,
-    "downloads_2026": 629,
-    "downloads_2026_with_mirrors": 1002,
+    "downloads_2026": 621,
+    "downloads_2026_with_mirrors": 995,
     "downloads_last_month": 23,
     "downloads_last_week": 4,
     "downloads_last_day": 0,
-    "fetched_at": "2026-12-10T20:36:56.033874+00:00"
+    "fetched_at": "2026-12-11T21:43:31.686383+00:00"
   },
   "py-googletrans": {
     "package_id": "py-googletrans",
@@ -173,11 +173,11 @@
     "author": null,
     "downloads_lifetime": 90000,
     "downloads_2026": 13806,
-    "downloads_2026_with_mirrors": 14455,
-    "downloads_last_month": 3330,
-    "downloads_last_week": 948,
-    "downloads_last_day": 78,
-    "fetched_at": "2026-12-10T20:36:56.033874+00:00"
+    "downloads_2026_with_mirrors": 14461,
+    "downloads_last_month": 3243,
+    "downloads_last_week": 825,
+    "downloads_last_day": 32,
+    "fetched_at": "2026-12-11T21:43:31.686383+00:00"
   },
   "googletrans-wheel2-py": {
     "package_id": "googletrans-wheel2-py",
@@ -193,8 +193,8 @@
     "downloads_2026": 102,
     "downloads_2026_with_mirrors": 328,
     "downloads_last_month": 17,
-    "downloads_last_week": 2,
+    "downloads_last_week": 1,
     "downloads_last_day": 0,
-    "fetched_at": "2026-12-10T20:36:56.033874+00:00"
+    "fetched_at": "2026-12-11T21:43:31.686383+00:00"
   }
 }
