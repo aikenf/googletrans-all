@@ -10,12 +10,12 @@
     "summary": "An unofficial Google Translate API for Python",
     "author": null,
     "downloads_lifetime": 102000000,
-    "downloads_2026": 11544203,
-    "downloads_2026_with_mirrors": 11559699,
-    "downloads_last_month": 626169,
-    "downloads_last_week": 174075,
-    "downloads_last_day": 13776,
-    "fetched_at": "2027-01-01T13:25:49.324420+00:00"
+    "downloads_2026": 11232739,
+    "downloads_2026_with_mirrors": 11248219,
+    "downloads_last_month": 615916,
+    "downloads_last_week": 151277,
+    "downloads_last_day": 11061,
+    "fetched_at": "2027-01-02T11:57:51.419259+00:00"
   },
   "googletrans-curl": {
     "package_id": "googletrans-curl",
@@ -30,10 +30,10 @@
     "downloads_lifetime": 5000,
     "downloads_2026": 2719,
     "downloads_2026_with_mirrors": 4656,
-    "downloads_last_month": 1022,
-    "downloads_last_week": 209,
-    "downloads_last_day": 21,
-    "fetched_at": "2027-01-01T13:25:49.324420+00:00"
+    "downloads_last_month": 1026,
+    "downloads_last_week": 196,
+    "downloads_last_day": 34,
+    "fetched_at": "2027-01-02T11:57:51.419259+00:00"
   },
   "googletrans-py": {
     "package_id": "googletrans-py",
@@ -46,12 +46,12 @@
     "summary": "Free Google Translate API for Python. Translates totally free of charge.",
     "author": "StarkProgrammer",
     "downloads_lifetime": 2000000,
-    "downloads_2026": 468616,
-    "downloads_2026_with_mirrors": 470114,
-    "downloads_last_month": 38879,
-    "downloads_last_week": 7937,
-    "downloads_last_day": 1092,
-    "fetched_at": "2027-01-01T13:25:49.324420+00:00"
+    "downloads_2026": 467310,
+    "downloads_2026_with_mirrors": 468802,
+    "downloads_last_month": 38522,
+    "downloads_last_week": 7704,
+    "downloads_last_day": 858,
+    "fetched_at": "2027-01-02T11:57:51.419259+00:00"
   },
   "googletrans-py39": {
     "package_id": "googletrans-py39",
@@ -64,12 +64,12 @@
     "summary": "Free Google Translate API for Python. Translates totally free of charge.",
     "author": "Coykto",
     "downloads_lifetime": 24000,
-    "downloads_2026": 3633,
-    "downloads_2026_with_mirrors": 4035,
-    "downloads_last_month": 310,
-    "downloads_last_week": 35,
-    "downloads_last_day": 4,
-    "fetched_at": "2027-01-01T13:25:49.324420+00:00"
+    "downloads_2026": 3632,
+    "downloads_2026_with_mirrors": 4031,
+    "downloads_last_month": 287,
+    "downloads_last_week": 34,
+    "downloads_last_day": 5,
+    "fetched_at": "2027-01-02T11:57:51.419259+00:00"
   },
   "googletrans-python": {
     "package_id": "googletrans-python",
@@ -82,12 +82,12 @@
     "summary": "googletrans-python package.",
     "author": "leeyunjai",
     "downloads_lifetime": 12000,
-    "downloads_2026": 811,
-    "downloads_2026_with_mirrors": 1196,
-    "downloads_last_month": 125,
-    "downloads_last_week": 36,
+    "downloads_2026": 809,
+    "downloads_2026_with_mirrors": 1192,
+    "downloads_last_month": 120,
+    "downloads_last_week": 27,
     "downloads_last_day": 0,
-    "fetched_at": "2027-01-01T13:25:49.324420+00:00"
+    "fetched_at": "2027-01-02T11:57:51.419259+00:00"
   },
   "googletrans-sw": {
     "package_id": "googletrans-sw",
@@ -101,11 +101,11 @@
     "author": "Skywind5487",
     "downloads_lifetime": 4000,
     "downloads_2026": 136,
-    "downloads_2026_with_mirrors": 615,
-    "downloads_last_month": 42,
-    "downloads_last_week": 12,
-    "downloads_last_day": 0,
-    "fetched_at": "2027-01-01T13:25:49.324420+00:00"
+    "downloads_2026_with_mirrors": 612,
+    "downloads_last_month": 40,
+    "downloads_last_week": 7,
+    "downloads_last_day": 1,
+    "fetched_at": "2027-01-02T11:57:51.419259+00:00"
   },
   "googletrans-wheel": {
     "package_id": "googletrans-wheel",
@@ -119,11 +119,11 @@
     "author": "SuHun Han",
     "downloads_lifetime": 2000,
     "downloads_2026": 142,
-    "downloads_2026_with_mirrors": 401,
-    "downloads_last_month": 39,
-    "downloads_last_week": 16,
-    "downloads_last_day": 6,
-    "fetched_at": "2027-01-01T13:25:49.324420+00:00"
+    "downloads_2026_with_mirrors": 398,
+    "downloads_last_month": 43,
+    "downloads_last_week": 17,
+    "downloads_last_day": 4,
+    "fetched_at": "2027-01-02T11:57:51.419259+00:00"
   },
   "googletrans-di": {
     "package_id": "googletrans-di",
@@ -137,11 +137,11 @@
     "author": null,
     "downloads_lifetime": 13000,
     "downloads_2026": 3302,
-    "downloads_2026_with_mirrors": 4316,
-    "downloads_last_month": 80,
-    "downloads_last_week": 25,
-    "downloads_last_day": 1,
-    "fetched_at": "2027-01-01T13:25:49.324420+00:00"
+    "downloads_2026_with_mirrors": 4313,
+    "downloads_last_month": 79,
+    "downloads_last_week": 13,
+    "downloads_last_day": 0,
+    "fetched_at": "2027-01-02T11:57:51.419259+00:00"
   },
   "googletrans-modified": {
     "package_id": "googletrans-modified",
@@ -155,11 +155,11 @@
     "author": "Hayk Serobyan",
     "downloads_lifetime": 15000,
     "downloads_2026": 266,
-    "downloads_2026_with_mirrors": 686,
+    "downloads_2026_with_mirrors": 683,
     "downloads_last_month": 51,
-    "downloads_last_week": 22,
-    "downloads_last_day": 10,
-    "fetched_at": "2027-01-01T13:25:49.324420+00:00"
+    "downloads_last_week": 19,
+    "downloads_last_day": 0,
+    "fetched_at": "2027-01-02T11:57:51.419259+00:00"
   },
   "py-googletrans": {
     "package_id": "py-googletrans",
@@ -172,12 +172,12 @@
     "summary": "An unofficial Google Translate API for Python",
     "author": null,
     "downloads_lifetime": 94000,
-    "downloads_2026": 16580,
-    "downloads_2026_with_mirrors": 17366,
-    "downloads_last_month": 4690,
-    "downloads_last_week": 1015,
-    "downloads_last_day": 21,
-    "fetched_at": "2027-01-01T13:25:49.324420+00:00"
+    "downloads_2026": 16561,
+    "downloads_2026_with_mirrors": 17345,
+    "downloads_last_month": 4718,
+    "downloads_last_week": 887,
+    "downloads_last_day": 111,
+    "fetched_at": "2027-01-02T11:57:51.419259+00:00"
   },
   "googletrans-wheel2-py": {
     "package_id": "googletrans-wheel2-py",
@@ -191,10 +191,10 @@
     "author": "StarkProgrammer",
     "downloads_lifetime": 3000,
     "downloads_2026": 118,
-    "downloads_2026_with_mirrors": 375,
+    "downloads_2026_with_mirrors": 373,
     "downloads_last_month": 30,
-    "downloads_last_week": 9,
+    "downloads_last_week": 7,
     "downloads_last_day": 0,
-    "fetched_at": "2027-01-01T13:25:49.324420+00:00"
+    "fetched_at": "2027-01-02T11:57:51.419259+00:00"
   }
 }
